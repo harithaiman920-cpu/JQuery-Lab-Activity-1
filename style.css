@@ -1,0 +1,79 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center; 
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+}
+.container {
+    width: 90%;
+    max-width: 800px;
+    margin: 0 auto; 
+    padding: 10px;
+}
+
+nav {
+    background-color: #f0f0f0;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.nav-button {
+    display: inline-block;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: #333;
+    background-color: #eee;
+    margin: 5px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+
+.logo {
+    max-width: 200px; 
+    height: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+.map-image {
+    display: block;      
+    width: 90%;         
+    max-width: 600px;    
+    height: auto;        
+    margin: 20px auto;  
+    border-radius: 8px; 
+}
+
+
+.contact-info {
+    text-align: left; 
+    display: inline-block; 
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+.contact-info p {
+    margin: 12px 0;
+    line-height: 1.5;
+}
+
+.social-buttons {
+    margin-top: 30px;
+}
+.social-button {
+    display: block; 
+    width: 280px;
+    margin: 10px auto; 
+    padding: 12px;
+    background-color: #e0e0e0;
+    text-decoration: none;
+    color: #333;
+    border-radius: 5px;
+    font-weight: bold;
+}

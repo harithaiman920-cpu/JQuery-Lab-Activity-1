@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact Us - Politeknik Seberang Perai</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<link rel="stylesheet" href="style.css">
+ 
+</head>
+<body>
+
+<div class="container">
+
+<nav>
+<a href="#" class="nav-button">About Us</a>
+<a href="#" class="nav-button">Our Services</a>
+<a href="#" class="nav-button">Registration Form</a>
+<a href="#" class="nav-button">Contact Us</a>
+</nav>
+
+<img src="image/poli logo.png" alt="Politeknik Seberang Perai Logo" class="logo">
+
+<p>Feel free to get in touch with us!</p>
+ 
+<div class="contact-info">
+<p><b>WhatsApp:</b> <a href="https://wa.me/60186261948">Send a WhatsApp message</a></p>
+<p><b>Call:</b> 018-6261958</p>
+<p><b>Email:</b> Politeknik Seberang Perai Administrator</p>
+<p><b>Address:</b> Politeknik Seberang Perai, Jalan Permatang Pauh, 
+13500 Permatang Pauh, Pulau Pinang, Malaysia</p>
+<img src="image/maps.png" alt="Politeknik Seberang Perai Location Map" class="map-image">
+</div>
+        
+
+
+
+<div class="social-buttons">
+<a href="#" class="social-button">Add Us on Facebook</a>
+<a href="#" class="social-button">Add Us on Twitter</a>
+<a href="#" class="social-button">Add Us on Instagram</a>
+</div>
+ 
+</div>
+
+<script>
+$(document).ready(function(){
+$("img").hide().fadeIn(2000);
+$(".nav-button").hover(function(){
+$(this).css("background-color", "#2196f3");
+}, function(){
+$(this).css("background-color", "");
+});
+});
+</script>
+
+</body>
+</html>
